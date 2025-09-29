@@ -145,6 +145,20 @@
 //! [`Mat::self_adjoint_eigenvalues`] (nondecreasing order), [`Mat::eigenvalues`]
 //! with the same conditions described above.
 //!
+//! ## Partial eigendecomposition
+//!
+//! Partial eigendecompositions are implemented in `faer` to calculate the leading $m$ eigenpairs
+//! of an $n\times n$ matrix, where $m<n$ with largest magnitude.
+//! It uses a the Krylov-Schur algorithm to compute the eigenpairs of both real and complex valued
+//! matrices.
+//!
+//! Depending on whether the input matrix is self-adjoint, multiple methods are procided to compute
+//! the partical eigendecomposition:
+//! * [`matrix_free::eigen::partial_self_adjoint_eigen`] can be used on self-adjoint matrices
+//! * [`matrix_free::eigen::partial_eigen`] can be used on general matrices
+//!
+//! For further information on how to use the functions, see their respective documentation.
+//!
 //! # crate features
 //!
 //! - `std`: enabled by default. links with the standard library to enable additional features such

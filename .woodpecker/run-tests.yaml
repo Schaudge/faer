@@ -15,3 +15,4 @@ steps:
       - rustup default nightly
       - cargo install cargo-nextest --locked
       - cd faer && cargo nextest run --features=unstable && cd ..
+      - cd faer-ffi && cargo build && cd ..
